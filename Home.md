@@ -1,4 +1,2 @@
-Welcome to the hwrjs wiki!
-
 ## Version history
-v1.0 - 28.12.2017 - first functional version released
+28.12.2017 - v1.0 - first functional version released
