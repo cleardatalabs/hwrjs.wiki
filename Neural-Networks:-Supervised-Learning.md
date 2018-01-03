@@ -1,0 +1,5 @@
+## Feed Forward Neural Network with Back Propagation Training (Multi-layer perceptron)
+
+Artificial Neural Networks (ANNs) are computational models representing structures and processes within real biological systems (animal/human brains). Similarly to real analogs ANNs are able to solve various tasks through the adaptation to external environment. One of the concepts of such adaptation in machine learning is **supervised learning** which assumes presence of **training data** - set of predefined samples. Each sample contain numeric array of inputs and desired array of outputs. Thus, the training data forms expectations around the model.
+
+There are many various different structures and implementations exists, multi-layer **perceptron** with **backpropagation** training algorithm is the one of simplest and well-known.
