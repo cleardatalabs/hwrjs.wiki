@@ -1,4 +1,5 @@
 ## Version history
+11.02.2018 - v1.2.1 - visualize network response
 
 26.01.2018 - v1.2 - mobile devices support
 
